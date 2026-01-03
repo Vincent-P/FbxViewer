@@ -1,0 +1,7 @@
+build
+*.sln
+*.vcxproj*
+bin
+obj
+.vs
+imgui.ini
